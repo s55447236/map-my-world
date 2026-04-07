@@ -1,70 +1,20 @@
-# 世界足迹
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
 
-一个基于 `Vite + React + TypeScript + Tailwind CSS` 的个人旅行足迹网站。
+# Run and deploy your AI Studio app
 
-当前版本已经从“世界遗产”主题切换为“世界足迹”主题，核心能力包括：
+This contains everything you need to run your app locally.
 
-- 邮箱身份登录
-- 记录去过的国家、省级地区、城市
-- 顶部统计国家数、省级地区数、城市数
-- 根据足迹估算地球版图覆盖率
-- 生成带有姓名和统计信息的分享链接
+View your app in AI Studio: https://ai.studio/apps/2d30ed9f-6246-4707-82c5-fa85d2f16ed2
 
-## 当前登录机制
+## Run Locally
 
-当前版本的“邮箱登录”是前端本地身份方案：
+**Prerequisites:**  Node.js
 
-- 用户名和邮箱保存在浏览器 `localStorage`
-- 每个邮箱对应一份独立足迹记录
-- 不依赖后端，不发送验证码
-- 适合原型验证和个人使用
 
-如果需要跨设备同步、真实邮箱登录、云端存储，建议下一步接入 Supabase Auth 或其他后端服务。
-
-## 本地开发
-
-### 环境要求
-
-- Node.js 18+
-- npm
-
-### 启动项目
-
-1. 安装依赖
-
-```bash
-npm install
-```
-
-2. 启动开发环境
-
-```bash
-npm run dev
-```
-
-3. 打开浏览器访问
-
-```text
-http://localhost:3000
-```
-
-## 构建
-
-```bash
-npm run build
-```
-
-构建产物会输出到 `dist/` 目录。
-
-## 主要目录
-
-- `src/App.tsx`: 世界足迹主页面、登录、记录、统计、分享逻辑
-- `src/index.css`: 全局样式
-- `public/`: 静态资源
-
-## 后续建议
-
-- 接入 Supabase，实现真实邮箱登录和云端同步
-- 增加地图点亮交互，按国家高亮足迹
-- 增加头像、个人简介和公开主页
-- 增加“旅行时间线”和“年度回顾”模块
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

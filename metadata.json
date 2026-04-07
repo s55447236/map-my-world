@@ -1,0 +1,7 @@
+{
+  "name": "World Conqueror - 占领地球",
+  "description": "An interactive world map application to track and celebrate your global travels. Mark countries you've visited, calculate occupied land area, and generate AI proclamations of your conquests.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
